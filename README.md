@@ -1,5 +1,7 @@
 # Robinhood Trader Skill
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 **Trade stocks, crypto, and options on Robinhood from the command line.**
 
 A Python skill for OpenClaw that provides programmatic access to Robinhood trading features.
